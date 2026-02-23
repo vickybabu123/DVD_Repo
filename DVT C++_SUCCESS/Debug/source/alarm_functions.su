@@ -1,0 +1,24 @@
+../source/Inflation.h:81:5:TimeParts::TimeParts(long int)	16	static
+../source/alarm_functions.h:44:7:AlarmErrorManager::AlarmErrorManager()	16	static
+../source/alarm_functions.cpp:38:9:uint8_t AlarmErrorManager::bootup()	24	static
+../source/alarm_functions.cpp:74:9:uint8_t AlarmErrorManager::checkConditions_uniform(uint16_t, uint16_t)	32	static
+../source/alarm_functions.cpp:198:9:uint8_t AlarmErrorManager::checkConditions_sequential(uint16_t, uint16_t)	32	static
+../source/alarm_functions.cpp:548:9:uint8_t AlarmErrorManager::al_err_stop_state()	24	static
+../source/alarm_functions.cpp:577:6:void AlarmErrorManager::triggerAlarm(AlarmType)	24	static
+../source/alarm_functions.cpp:640:6:void AlarmErrorManager::triggerError(ErrorType)	24	static
+../source/alarm_functions.cpp:698:6:void AlarmErrorManager::applyAlarmBehavior(AlarmType)	16	static
+../source/alarm_functions.cpp:828:6:void AlarmErrorManager::OFF_AlarmBehavior(AlarmType)	16	static
+../source/alarm_functions.cpp:918:6:void AlarmErrorManager::applyErrorBehavior(ErrorType)	16	static
+../source/alarm_functions.cpp:954:6:void AlarmErrorManager::OFF_ErrorBehavior(ErrorType)	16	static
+../source/alarm_functions.cpp:975:6:void AlarmErrorManager::clearAlarm()	16	static
+../source/alarm_functions.cpp:980:6:void AlarmErrorManager::clearError()	16	static
+../source/alarm_functions.cpp:985:6:void AlarmErrorManager::muteBuzzer()	16	static
+../source/alarm_functions.cpp:990:6:bool AlarmErrorManager::isMuted() const	16	static
+../source/alarm_functions.cpp:995:11:AlarmType AlarmErrorManager::getActiveAlarm() const	16	static
+../source/alarm_functions.cpp:1000:11:ErrorType AlarmErrorManager::getActiveError() const	16	static
+../source/alarm_functions.cpp:1005:6:void AlarmErrorManager::reset()	16	static
+../source/alarm_functions.cpp:1010:6:void AlarmErrorManager::PauseTherapy()	16	static
+../source/alarm_functions.cpp:1020:6:void AlarmErrorManager::goingto_standby_mode()	16	static
+../source/alarm_functions.cpp:1054:6:void AlarmErrorManager::standby_mode_tohome()	40	static
+../source/alarm_functions.cpp:1112:1:void __static_initialization_and_destruction_0()	8	static
+../source/alarm_functions.cpp:1112:1:cpp)	8	static

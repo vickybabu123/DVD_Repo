@@ -1,0 +1,3 @@
+../source/DRV_8411.cpp:26:6:void DRV_8411_init()	4	static
+../source/DRV_8411.cpp:32:6:void DRV_8411_on()	4	static
+../source/DRV_8411.cpp:37:6:void DRV_8411_off()	4	static

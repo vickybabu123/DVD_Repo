@@ -1,0 +1,5 @@
+../source/I2C_Driver.cpp:33:6:void i2c_Init_2(uint16_t)	16	static
+../source/I2C_Driver.cpp:91:6:void i2c_start_2(uint8_t)	24	static
+../source/I2C_Driver.cpp:110:6:void i2c_Stop_2()	16	static
+../source/I2C_Driver.cpp:128:10:uint32_t EEPROM_datawrite(uint16_t, uint32_t, uint16_t)	40	static
+../source/I2C_Driver.cpp:245:10:uint32_t EEPROM_dataread(uint16_t, uint16_t)	40	static

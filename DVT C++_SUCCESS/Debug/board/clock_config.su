@@ -1,0 +1,7 @@
+D:\ArulArasan\PRODUCT\DVT\WORKOUTS\2025\October 2025\04-10-2023\ver 0.84\DVT C++ SUCCESS stage-4\drivers/fsl_power.h:385:20:POWER_DisablePD	16	static
+../board/clock_config.c:53:6:BOARD_InitBootClocks	8	static
+../board/clock_config.c:77:6:BOARD_BootClockFRO12M	8	static
+../board/clock_config.c:124:6:BOARD_BootClockFROHF96M	8	static
+../board/clock_config.c:178:6:BOARD_BootClockPLL100M	40	static
+../board/clock_config.c:253:6:BOARD_BootClockPLL150M	40	static
+../board/clock_config.c:327:6:BOARD_BootClockPLL1_150M	40	static

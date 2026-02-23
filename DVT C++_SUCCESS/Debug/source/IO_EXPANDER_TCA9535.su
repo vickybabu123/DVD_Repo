@@ -1,0 +1,8 @@
+../source/IO_EXPANDER_TCA9535.cpp:37:6:void io_exp_i2c_init(uint16_t)	16	static
+../source/IO_EXPANDER_TCA9535.cpp:95:6:void i2c_start_io(uint8_t)	24	static
+../source/IO_EXPANDER_TCA9535.cpp:114:6:void i2c_Stop_io()	16	static
+../source/IO_EXPANDER_TCA9535.cpp:132:6:void init_IO_TCA9535()	8	static
+../source/IO_EXPANDER_TCA9535.cpp:165:10:uint32_t IO_TCA9535_datawrite(uint16_t, uint32_t, uint16_t)	40	static
+../source/IO_EXPANDER_TCA9535.cpp:272:10:uint32_t IO_TCA9535_dataread(uint16_t, uint16_t)	40	static
+../source/IO_EXPANDER_TCA9535.cpp:397:6:void CONFIG_TCA9535()	16	static
+../source/IO_EXPANDER_TCA9535.cpp:411:6:void READ_TCA9535(uint8_t*)	24	static

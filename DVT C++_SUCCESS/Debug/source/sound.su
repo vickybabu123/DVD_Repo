@@ -1,0 +1,8 @@
+../source/sound.cpp:48:6:void buzzer_pwm()	8	static
+../source/sound.cpp:70:6:void buzzer_pwm_stop()	4	static
+../source/sound.cpp:107:6:void pwm_sta(uint32_t, uint32_t)	16	static
+../source/sound.cpp:123:6:void alarm_sound_tone()	8	static
+../source/sound.cpp:189:6:void beep_sound()	8	static
+../source/sound.cpp:206:6:void long_beep_sound()	8	static
+../source/sound.cpp:223:6:void Power_off_beep_sound()	8	static
+../source/sound.cpp:234:6:void beep(uint8_t)	24	static

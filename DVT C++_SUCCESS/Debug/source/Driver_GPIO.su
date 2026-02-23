@@ -1,0 +1,2 @@
+../source/Driver_GPIO.cpp:23:6:void peripheral_init()	8	static
+../source/Driver_GPIO.cpp:46:6:void GPIO_Init()	16	static

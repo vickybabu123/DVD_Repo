@@ -1,0 +1,1 @@
+../source/semihost_hardfault.cpp:52:6:void HardFault_Handler()	0	static

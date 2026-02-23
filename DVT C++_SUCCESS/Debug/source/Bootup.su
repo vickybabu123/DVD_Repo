@@ -1,0 +1,2 @@
+../source/Bootup.cpp:23:6:void boot_up()	8	static
+../source/Bootup.cpp:55:6:void default_values_update()	8	static

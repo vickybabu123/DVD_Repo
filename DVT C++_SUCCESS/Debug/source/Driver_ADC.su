@@ -1,0 +1,8 @@
+D:\01_Vignesh Babu R\05_Z_Base_Code\59_DVT\ver 0.85 sequential\DVT C++ SUCCESS stage-4\drivers/fsl_power.h:385:20:void POWER_DisablePD(pd_bit_t)	16	static
+../source/Driver_ADC.cpp:26:11:uint16_t ADC_read(uint8_t)	24	static
+../source/Driver_ADC.cpp:43:6:void CLOCK_SetDiv(clock_div_name_t, uint32_t, bool)	24	static
+../source/Driver_ADC.cpp:61:6:void LPADC_Init(uint8_t)	16	static
+../source/Driver_ADC.cpp:110:6:void ADC_cmd_config(uint32_t)	24	static
+../source/Driver_ADC.cpp:167:6:void ADC_trig_config(uint32_t)	16	static
+../source/Driver_ADC.cpp:208:10:uint16_t ADC_conv(uint8_t)	24	static
+../source/Driver_ADC.cpp:264:6:void test_adc()	24	static

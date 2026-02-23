@@ -1,0 +1,14 @@
+../source/UsageLockManager.cpp:37:1:UsageLockManager::UsageLockManager()	16	static
+../source/UsageLockManager.cpp:46:6:bool UsageLockManager::is_locked()	16	static
+../source/UsageLockManager.cpp:69:6:void UsageLockManager::showUsage_days()	24	static
+../source/UsageLockManager.cpp:102:6:void UsageLockManager::days_edit(uint16_t&)	32	static
+../source/UsageLockManager.cpp:270:6:void UsageLockManager::load_lock_used_hours(uint16_t)	16	static
+../source/UsageLockManager.cpp:338:6:void UsageLockManager::showUsage()	24	static
+../source/UsageLockManager.cpp:391:6:void UsageLockManager::passwordEdit()	24	static
+../source/UsageLockManager.cpp:432:6:bool UsageLockManager::verifyPassword(uint16_t) const	16	static
+../source/UsageLockManager.cpp:437:6:void UsageLockManager::load()	16	static
+../source/UsageLockManager.cpp:442:6:void UsageLockManager::save()	16	static
+../source/UsageLockManager.cpp:459:6:void UsageLockManager::password_edit(uint16_t&)	32	static
+../source/UsageLockManager.cpp:614:6:void UsageLockManager::hour_edit(uint16_t&)	32	static
+../source/UsageLockManager.cpp:761:2:void __static_initialization_and_destruction_0()	8	static
+../source/UsageLockManager.cpp:761:2:cpp)	8	static

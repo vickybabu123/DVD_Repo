@@ -1,0 +1,6 @@
+../source/vibration_sensor.cpp:8:1:VibrationSensor::VibrationSensor()	16	static
+../source/vibration_sensor.cpp:13:6:void VibrationSensor::init()	16	static
+../source/vibration_sensor.cpp:19:6:bool VibrationSensor::isVibrated()	16	static
+../source/vibration_sensor.cpp:41:6:bool VibrationSensor::is_lowVibrated()	16	static
+../source/vibration_sensor.cpp:49:1:void __static_initialization_and_destruction_0(int, int)	16	static
+../source/vibration_sensor.cpp:49:1:cpp)	8	static

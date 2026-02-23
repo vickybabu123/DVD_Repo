@@ -1,0 +1,12 @@
+../source/seven_segment_display.cpp:86:6:void segment_init()	4	static
+../source/seven_segment_display.cpp:142:6:void print_string(char, const char*)	24	static
+../source/seven_segment_display.cpp:246:6:void print_number(unsigned int, unsigned char, unsigned char, unsigned char, unsigned char)	32	static
+../source/seven_segment_display.cpp:261:6:void convert_number(unsigned int, unsigned char, unsigned char, unsigned char, unsigned char*)	24	static
+../source/seven_segment_display.cpp:304:6:void print_number1(unsigned char, unsigned int, unsigned char, unsigned char, unsigned char, unsigned char)	32	static
+../source/seven_segment_display.cpp:313:6:void convert_number1(unsigned char, unsigned int, unsigned char, unsigned char, unsigned char, unsigned char*)	24	static
+../source/seven_segment_display.cpp:367:6:void clrscr()	8	static
+../source/seven_segment_display.cpp:376:6:void print_load(char, uint8_t)	32	static
+../source/seven_segment_display.cpp:399:6:void segment_display_latch()	4	static
+../source/seven_segment_display.cpp:550:6:void print_time(unsigned int, unsigned char, unsigned char, unsigned char, unsigned char)	32	static
+../source/seven_segment_display.cpp:558:6:void convert_number_time(unsigned int, unsigned char, unsigned char, unsigned char, unsigned char*)	24	static
+../source/seven_segment_display.cpp:600:6:void allglow_disp()	16	static

@@ -1,0 +1,7 @@
+../source/Buzzer.cpp:30:7:void buzzer_init()	4	static
+../source/Buzzer.cpp:37:6:void delay_msec(uint16_t)	16	static
+../source/Buzzer.cpp:43:6:void sound_on(uint8_t)	16	static
+../source/Buzzer.cpp:58:6:void warn_beep()	8	static
+../source/Buzzer.cpp:68:6:void critical_tone()	40	static
+../source/Buzzer.cpp:142:6:void beep(uint8_t)	24	static
+../source/Buzzer.cpp:156:6:void tone_gen()	8	static
